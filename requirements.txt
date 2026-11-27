@@ -1,0 +1,8 @@
+# Python 3.13 (tested with 3.13.18); CPU only, 8-16 GB RAM
+numpy==2.5.3
+scipy==1.18.1        # HiGHS MILP solver via scipy.optimize.milp
+pandas==3.0.5
+scikit-learn==1.9.1
+xgboost==2.1.4
+shap==0.54.1         # used only by the validation suite
+matplotlib==3.11.2

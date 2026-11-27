@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "Certifying Shapley-value attributions of tree ensembles over input sets: code and results"
+type: software
+authors:
+  - family-names: Alshanketi
+    given-names: Faisal
+    affiliation: "Department of Computer Science, College of Engineering and Computer Science, Jazan University, Jazan 45142, Saudi Arabia"
+version: "1.0"
+license: MIT
